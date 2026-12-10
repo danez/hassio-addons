@@ -9,7 +9,7 @@ ARG RESTICPROFILE_VERSION=0.35.0
 # renovate: datasource=github-releases depName=restic packageName=restic/restic
 ARG RESTIC_VERSION=0.20.0
 # renovate: datasource=github-releases depName=rclone packageName=rclone/rclone
-ARG RCLONE_VERSION=1.76.0
+ARG RCLONE_VERSION=1.76.1
 RUN <<EOF
 set -eu
 apk add --no-cache \

@@ -1,3 +1,7 @@
+# 2.2.32
+
+- Update `rclone` from 1.76.0 to 1.76.1 (#213)
+
 # 2.2.31
 
 - Update `ghcr.io/hassio-addons/base` from 21.1.0 to 21.1.1 (#212)
