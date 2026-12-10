@@ -1,3 +1,7 @@
+# 3.0.38
+
+- Update `node` from 22.23.5-trixie-slim to 22.24.0-trixie-slim (#214)
+
 # 3.0.37
 
 - Update `ghcr.io/hassio-addons/debian-base` from 9.5.2 to 9.6.0 (#210)
