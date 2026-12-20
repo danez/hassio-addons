@@ -1,3 +1,7 @@
+# 3.0.39
+
+- Update `node` from 8aab0e1 to 45721e2 (#216)
+
 # 3.0.38
 
 - Update `node` from 22.23.5-trixie-slim to 22.24.0-trixie-slim (#214)
