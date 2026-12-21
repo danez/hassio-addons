@@ -1,6 +1,12 @@
 # 2.2.33
 
 - Update `ghcr.io/hassio-addons/base` from 21.1.1 to 22.0.0 (#215)
+- Update `Alpine Linux` from 3.24 to 3.25 (#215)
+- Update `cifs-utils` from 7.5-r1 to 7.9-r0 (#215)
+- Update `lsblk` from 2.42.3-r1 to 2.42.4-r3 (#215)
+- Update `openssh-client-default` from 10.3_p1-r2 to 10.6_p2-r0 (#215)
+- Update `PostgreSQL client` from 18.7-r0 to 19.0-r1 (#215)
+- Update `yq-go` from 4.53.3-r2 to 4.54.1-r1 (#215)
 
 # 2.2.32
 
