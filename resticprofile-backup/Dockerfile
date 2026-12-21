@@ -1,4 +1,4 @@
-FROM ghcr.io/hassio-addons/base:21.1.1@sha256:862209aff748649e600fc995449849739edc9777e28ffd0b24cf37bc4f39e9fd
+FROM ghcr.io/hassio-addons/base:22.0.0@sha256:126144576d12ebb4482d79095dd04065d506a51e35059237d01d6ce76991575b
 
 # Copy root filesystem
 COPY rootfs /
@@ -14,12 +14,12 @@ RUN <<EOF
 set -eu
 apk add --no-cache \
   ca-certificates=20261020-r0 \
-  cifs-utils=7.5-r1 \
-  lsblk=2.42.3-r1 \
-  openssh-client-default=10.3_p1-r2 \
-  postgresql18-client=18.7-r0 \
+  cifs-utils=7.9-r0 \
+  lsblk=2.42.4-r3 \
+  openssh-client-default=10.6_p2-r0 \
+  postgresql19-client=19.0-r1 \
   tzdata=2026f-r0 \
-  yq-go=4.53.3-r2
+  yq-go=4.54.1-r1
 
 yq --version
 
