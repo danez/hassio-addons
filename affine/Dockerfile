@@ -49,6 +49,10 @@ EOF
 # Enable jemalloc by preloading the library
 ENV LD_PRELOAD=libjemalloc.so.2
 
+# AFFiNE 0.27.4's native AI runtime reads these independently of the Node.js server.
+ENV DEPLOYMENT_TYPE=selfhosted \
+    AFFINE_BACKEND_RUNTIME_CONFIG_PATH=/root/.affine/config/config.json
+
 EXPOSE 3010
 
 # Copy root filesystem
