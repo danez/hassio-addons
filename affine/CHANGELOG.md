@@ -1,3 +1,7 @@
+# 3.0.40
+
+- Fix missing custom AI endpoints by making the native AI runtime use self-hosted mode and the app's `config.json` (#217).
+
 # 3.0.39
 
 - Update `node` from 8aab0e1 to 45721e2 (#216)
