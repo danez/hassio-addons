@@ -46,7 +46,6 @@ container:
   folder commonly shown as `/config` inside Home Assistant itself and contains
   files such as `configuration.yaml`, automations, scripts, custom components,
   and similar Home Assistant configuration data.
-- `/media`: the Home Assistant media folder.
 - `/ssl`: Home Assistant SSL certificates.
 
 The following Home Assistant folders are mounted (read-write) inside the app
@@ -57,9 +56,15 @@ container:
   Assistant host this is the same data that appears under
   `/addon_configs/xxx_resticprofile-backup/`. This is **not** the main Home
   Assistant configuration directory; use `/homeassistant` for that.
+- `/media`: the Home Assistant media folder. You can back up files here or use
+  a mounted drive as a repository (for example, `local:/media/wd2/backup/restic`).
 - `/share`: the Home Assistant shared folder. This can be used as a writable
   staging area for files created by `run-before` commands, database dumps, or
   other temporary backup sources.
+
+If you back up `/media`, exclude any repository stored under it from the backup.
+Make sure the external drive is mounted before starting the app. Otherwise, the
+app may initialize a repository on Home Assistant's internal storage.
 
 ### Mounting Local Disks
 
