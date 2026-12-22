@@ -1,3 +1,8 @@
+# 2.2.34
+
+- Mount `/media` read-write so Restic can create and update repositories on
+  external drives mounted there (#220).
+
 # 2.2.33
 
 - Update `ghcr.io/hassio-addons/base` from 21.1.1 to 22.0.0 (#215)
